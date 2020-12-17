@@ -72,7 +72,7 @@ Level:     | High Score:
 22| 254
 23| 1007
   
-**All these high scores were reached while maintaining an efficient number of moves (under 10 per second)*.  
+* *All these high scores were reached while maintaining an efficient number of moves (under 10 per second).*  
 Scores could be easily be higher if the number of moves was much higher using a smaller sleep time for the threads, but that would be inefficient.
 
 <p>&nbsp;</p>
